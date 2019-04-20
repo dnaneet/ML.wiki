@@ -3,7 +3,9 @@ Welcome to the ML wiki!
 **PIP packages installed for the ipython notebook to function correctly.**
 
 Package                            Version      
+
 ---------------------------------- -------------
+
 jupyter                            1.0.0        
 jupyter-client                     5.2.4        
 jupyter-console                    5.2.0        
